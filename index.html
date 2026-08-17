@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Urwat-ul-wusqa — Online Arabic & Islamic Studies Academy by Tutor Darakhshan Anjum.">
+  <title>Urwat-ul-wusqa | Arabic & Islamic Studies Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Urwat-ul-wusqa home">
+        <span class="brand-mark">و</span>
+        <span>
+          <strong>URWAT-UL-WUSQA</strong>
+          <small>ILM • IMAN • AKHLAQ</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#courses" data-i18n="nav.courses">Courses</a>
+        <a href="#classes" data-i18n="nav.classes">Classes</a>
+        <a href="#materials" data-i18n="nav.materials">Study Material</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <select id="languageSelect" class="language-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="ur">اردو</option>
+          <option value="hi">Hinglish</option>
+        </select>
+        <a class="btn btn-small btn-outline hide-mobile" href="#contact" data-i18n="nav.login">Login</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#classes">Classes</a>
+      <a href="#materials">Study Material</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-card hero-copy">
+          <div class="pattern"></div>
+          <div class="eyebrow" data-i18n="hero.eyebrow">ONLINE ARABIC & ISLAMIC STUDIES ACADEMY</div>
+          <h1>URWAT-UL-WUSQA</h1>
+          <div class="arabic-title">عُرْوَةُ الْوُثْقَى</div>
+          <p class="tagline">ILM • IMAN • AKHLAQ</p>
+          <p class="hero-description" data-i18n="hero.description">
+            Structured online learning in Arabic, Quranic reading, Tajweed and Islamic studies — designed for children, families and learners of all levels.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:uwusqa178@gmail.com?subject=Urwat-UL-Wusqa  %20Course%20Enquiry" data-i18n="hero.enquire">Enquire About Classes</a>
+            <a class="btn btn-outline" href="#courses" data-i18n="hero.explore">Explore Courses</a>
+          </div>
+          <div class="trust-row">
+            <span>✓ 10+ Years Experience</span>
+            <span>✓ Family Friendly</span>
+            <span>✓ Structured Learning</span>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <div class="profile-avatar">د</div>
+          <div class="profile-label">TUTOR</div>
+          <h2>Darakhshan Anjum</h2>
+          <p class="experience">10+ Years Experience</p>
+          <p>Arabic & Islamic Studies Tutor</p>
+          <div class="profile-tags">
+            <span>Personalised</span>
+            <span>Online</span>
+            <span>Family Friendly</span>
+          </div>
+          <a class="btn btn-primary full" href="mailto:uwusqa178@gmail.com?subject=Urwat-UL-Wusqa%20Enquiry">Contact Tutor</a>
+          <p class="email">uwusqa178@gmail.com</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">LEARN WITH STRUCTURE</div>
+            <h2 data-i18n="courses.title">Our Courses</h2>
+            <p data-i18n="courses.subtitle">Lessons, study material, practice, homework and progress — all in one place.</p>
+          </div>
+          <input id="courseSearch" class="search" type="search" placeholder="Search courses..." aria-label="Search courses">
+        </div>
+
+        <div class="course-grid" id="courseGrid">
+          <article class="course-card" data-search="noorani qaida quran arabic reading">
+            <div class="course-icon">📖</div>
+            <h3>Noorani Qaida</h3><div class="arabic">نورانی قاعدہ</div>
+            <p>Arabic letters, harakaat, joining letters and basic Quran reading practice.</p>
+            <button class="text-btn course-open" data-course="Noorani Qaida">View Course →</button>
+          </article>
+
+          <article class="course-card" data-search="tajweed quran recitation makharij">
+            <div class="course-icon">ق</div>
+            <h3>Tajweed</h3><div class="arabic">تجوید</div>
+            <p>Makharij, Noon Saakinah, Tanween, Madd, Qalqalah and practical recitation.</p>
+            <button class="text-btn course-open" data-course="Tajweed">View Course →</button>
+          </article>
+
+          <article class="course-card" data-search="amma para quran juz">
+            <div class="course-icon">☾</div>
+            <h3>Amma Para</h3><div class="arabic">عمّ پارہ</div>
+            <p>Quran reading, revision, memorisation support and pronunciation practice.</p>
+            <button class="text-btn course-open" data-course="Amma Para">View Course →</button>
+          </article>
+
+          <article class="course-card" data-search="hadees hadith">
+            <div class="course-icon">✦</div>
+            <h3>Hadees</h3><div class="arabic">حدیث</div>
+            <p>Selected hadith lessons, meanings, vocabulary and practical reflection.</p>
+            <button class="text-btn course-open" data-course="Hadees">View Course →</button>
+          </article>
+
+          <article class="course-card" data-search="names allah asma ul husna">
+            <div class="course-icon">الله</div>
+            <h3>Names of Allah</h3><div class="arabic">أسماء الله الحسنى</div>
+            <p>Learn the beautiful names of Allah, meanings and memorisation.</p>
+            <button class="text-btn course-open" data-course="Names of Allah">View Course →</button>
+          </article>
+
+          <article class="course-card" data-search="arabic language grammar vocabulary conversation">
+            <div class="course-icon">ع</div>
+            <h3>Arabic</h3><div class="arabic">عربي</div>
+            <p>Reading, writing, vocabulary, grammar and conversation.</p>
+            <button class="text-btn course-open" data-course="Arabic">View Course →</button>
+          </article>
+
+          <article class="course-card" data-search="dua duas supplication">
+            <div class="course-icon">🤲</div>
+            <h3>Dua</h3><div class="arabic">دعاء</div>
+            <p>Daily and important duas with meanings and memorisation support.</p>
+            <button class="text-btn course-open" data-course="Dua">View Course →</button>
+          </article>
+
+          <article class="course-card" data-search="seerat seerah prophet">
+            <div class="course-icon">☪</div>
+            <h3>Seerat</h3><div class="arabic">سیرت</div>
+            <p>Structured lessons about the life and teachings of Prophet Muhammad ﷺ.</p>
+            <button class="text-btn course-open" data-course="Seerat">View Course →</button>
+          </article>
+
+          <article class="course-card" data-search="usulus salasa usool thalatha">
+            <div class="course-icon">▤</div>
+            <h3>Usulus Salasa</h3><div class="arabic">أصول الثلاثة</div>
+            <p>Foundational Islamic principles taught progressively.</p>
+            <button class="text-btn course-open" data-course="Usulus Salasa">View Course →</button>
+          </article>
+
+          <article class="course-card" data-search="fiqh islamic jurisprudence">
+            <div class="course-icon">⚖</div>
+            <h3>Fiqh</h3><div class="arabic">فقه</div>
+            <p>Age-appropriate lessons, questions and practical learning.</p>
+            <button class="text-btn course-open" data-course="Fiqh">View Course →</button>
+          </article>
+
+          <article class="course-card" data-search="tawheed tauheed">
+            <div class="course-icon">✧</div>
+            <h3>Tawheed</h3><div class="arabic">توحيد</div>
+            <p>Foundational concepts and guided Islamic learning.</p>
+            <button class="text-btn course-open" data-course="Tawheed">View Course →</button>
+          </article>
+
+          <article class="course-card" data-search="hisnul muslim dua">
+            <div class="course-icon">❖</div>
+            <h3>Hisnul Muslim</h3><div class="arabic">حصن المسلم</div>
+            <p>Dua learning and memorisation using authorised reference material.</p>
+            <button class="text-btn course-open" data-course="Hisnul Muslim">View Course →</button>
+          </article>
+        </div>
+        <p class="empty-state" id="emptyState">No courses found.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="classes">
+      <div class="container">
+        <div class="section-heading centered">
+          <div>
+            <div class="eyebrow">THE LEARNING SYSTEM</div>
+            <h2>How Learning Works</h2>
+            <p>A simple, structured journey for students and parents.</p>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step"><span>01</span><h3>Learn</h3><p>Attend the live class and study the lesson material.</p></div>
+          <div class="step"><span>02</span><h3>Practice</h3><p>Complete exercises, reading practice and memorisation.</p></div>
+          <div class="step"><span>03</span><h3>Homework</h3><p>Complete and submit your assigned work.</p></div>
+          <div class="step"><span>04</span><h3>Feedback</h3><p>Receive teacher feedback and corrections.</p></div>
+          <div class="step"><span>05</span><h3>Progress</h3><p>Track lessons, homework and course completion.</p></div>
+        </div>
+
+        <div class="dashboard-preview">
+          <div class="dashboard-card">
+            <div class="card-top"><h3>Student Dashboard</h3><span class="status">ACTIVE</span></div>
+            <p class="muted">Assalamu Alaikum, welcome back!</p>
+            <div class="metrics">
+              <div><strong>8</strong><small>Courses</small></div>
+              <div><strong>24</strong><small>Lessons</small></div>
+              <div><strong>18</strong><small>Homework</small></div>
+              <div><strong>85%</strong><small>Progress</small></div>
+            </div>
+            <div class="progress-row"><span>Tajweed</span><b>72%</b></div>
+            <div class="progress"><i style="width:72%"></i></div>
+            <div class="progress-row"><span>Arabic</span><b>60%</b></div>
+            <div class="progress"><i style="width:60%"></i></div>
+          </div>
+
+          <div class="dashboard-card">
+            <div class="card-top"><h3>Upcoming Class</h3><span class="status">SCHEDULED</span></div>
+            <div class="lesson-row"><div><b>Tajweed — Lesson 5</b><small>Makharij & practical reading</small></div><button class="btn btn-small btn-primary" id="joinClass">Join Class</button></div>
+            <div class="lesson-row"><div><b>Arabic — Lesson 8</b><small>Daily vocabulary</small></div><span class="muted">Upcoming</span></div>
+            <div class="lesson-row"><div><b>Homework</b><small>Tajweed Lesson 4</small></div><span class="warning">Pending</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="materials">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">STUDY • PRACTICE • REVISE</div>
+            <h2>Study Material</h2>
+            <p>Organised resources for every course and lesson.</p>
+          </div>
+        </div>
+
+        <div class="material-grid">
+          <div class="material-card"><span class="material-icon">PDF</span><div><h3>Tajweed Rules — Notes</h3><p>Lesson summaries and revision points.</p></div><button class="text-btn" onclick="demoMessage('Material preview')">View</button></div>
+          <div class="material-card"><span class="material-icon audio">♪</span><div><h3>Pronunciation Practice</h3><p>Teacher-provided audio practice.</p></div><button class="text-btn" onclick="demoMessage('Audio player')">Play</button></div>
+          <div class="material-card"><span class="material-icon">PDF</span><div><h3>Practice Worksheet</h3><p>Exercises for lesson revision.</p></div><button class="text-btn" onclick="demoMessage('Worksheet preview')">View</button></div>
+          <div class="material-card"><span class="material-icon video">▶</span><div><h3>Lesson Video</h3><p>Optional tutor-created explanations.</p></div><button class="text-btn" onclick="demoMessage('Video lesson')">Watch</button></div>
+          <div class="material-card"><span class="material-icon">A</span><div><h3>Arabic Vocabulary</h3><p>Words, meanings and practice.</p></div><button class="text-btn" onclick="demoMessage('Vocabulary')">Study</button></div>
+          <div class="material-card"><span class="material-icon">✓</span><div><h3>Homework</h3><p>Assignments linked to each lesson.</p></div><button class="text-btn" onclick="demoMessage('Homework area')">Open</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="about">
+      <div class="container about-grid">
+        <div>
+          <div class="eyebrow">ABOUT THE TUTOR</div>
+          <h2>Learn with Darakhshan Anjum</h2>
+          <p class="large-text">
+            Darakhshan Anjum brings 10+ years of teaching experience to structured online Arabic and Islamic Studies education.
+            The learning experience is designed to be clear, personalised, family-friendly and focused on steady progress.
+          </p>
+        </div>
+        <div class="about-points">
+          <div>✓ 10+ years teaching experience</div>
+          <div>✓ Arabic & Islamic Studies</div>
+          <div>✓ Quranic reading & Tajweed</div>
+          <div>✓ Study material & homework</div>
+          <div>✓ Progress and revision support</div>
+          <div>✓ Family-friendly online environment</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-card">
+        <div>
+          <div class="eyebrow">START YOUR LEARNING JOURNEY</div>
+          <h2>Contact the Tutor</h2>
+          <p>For course information, timings and admission enquiries.</p>
+          <a class="email-link" href="mailto:uwusqa178@gmail.com">uwusqa178@gmail.com</a>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input required type="text" name="name" placeholder="Student / Parent Name">
+          <input required type="email" name="email" placeholder="Email Address">
+          <select name="course">
+            <option>Course interested in</option>
+            <option>Noorani Qaida</option><option>Tajweed</option><option>Amma Para</option>
+            <option>Hadees</option><option>Names of Allah</option><option>Arabic</option>
+            <option>Dua</option><option>Seerat</option><option>Usulus Salasa</option>
+            <option>Fiqh</option><option>Tawheed</option><option>Hisnul Muslim</option>
+          </select>
+          <textarea required name="message" rows="4" placeholder="Your message"></textarea>
+          <button class="btn btn-primary full" type="submit">Send Enquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><strong>URWAT-UL-WUSQA</strong><small>ILM • IMAN • AKHLAQ</small></div>
+      <div><a href="#courses">Courses</a><a href="#materials">Study Material</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+      <div><a href="mailto:uwusqa178@gmail.com">uwusqa178@gmail.com</a></div>
+    </div>
+    <div class="container copyright">© 2026 Urwat-UL-Wusqa. All Rights Reserved.</div>
+  </footer>
+
+  <div class="modal" id="courseModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="eyebrow">COURSE OVERVIEW</div>
+      <h2 id="modalTitle">Course</h2>
+      <p id="modalDescription"></p>
+      <div class="module-list" id="moduleList"></div>
+      <a class="btn btn-primary full" href="#contact" id="modalEnquire">Enquire About This Course</a>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
